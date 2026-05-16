@@ -44,3 +44,7 @@ Open http://localhost:3000
 ## Development
 
 See [`backend/README.md`](backend/README.md) and [`frontend/README.md`](frontend/README.md).
+
+## Hosting on Android (Termux)
+
+See [`TERMUX.md`](TERMUX.md) for a step-by-step guide. Note: Termux can't run local Whisper, so you must use the OpenAI transcription provider on Android.
